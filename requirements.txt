@@ -1,0 +1,6 @@
+torch>=2.0.0
+tokenizers>=0.15.0
+huggingface_hub>=0.20.0
+faiss-cpu>=1.7.4
+numpy>=1.24.0
+datasets>=2.14.0
